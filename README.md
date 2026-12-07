@@ -1,8 +1,6 @@
 ## Hi, I'm Mana.
 
-Software Developer with **3+ years of commercial experience** building web applications, developing user interfaces and integrating APIs.
-
-I enjoy turning ideas into practical applications, writing clean code and exploring new technologies.
+Software Developer with **3+ years of commercial experience** building web applications, developing user interfaces and integrating APIs. I enjoy turning ideas into practical applications, writing clean code and exploring new technologies.
 
 ## Technical Skills
 
@@ -22,9 +20,6 @@ I enjoy turning ideas into practical applications, writing clean code and explor
 - Microsoft Azure, AWS
 
 ## Professional Experience
-
-- **Full Stack Engineer — SOUL+WOLF** | Australia (2024–2025)
-- **Frontend Developer — Digital League** | Moscow (2022–2024)
 
 Experience includes building web applications, reusable UI components, API integrations, application state management and working in Agile teams.
 
